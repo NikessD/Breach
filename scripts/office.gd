@@ -274,6 +274,7 @@ func blackout():
 	$LightButton.set_visible(false)
 	ardent.move_timer.stop()
 	ricky.move_timer.stop()
+	cage.move_timer.stop()
 	GlobalVars.blackout = true
 	if GlobalVars.view_left:
 		node_office_animationplayer.play_backwards("animation_view_left")
@@ -285,6 +286,8 @@ func blackout():
 	node_viewbuttons.set_visible(false)
 	sprite_lightbutton.set_visible(false)
 	$PowerDownSound.play() 
+	$"../TimerHalucination".stop()
+	$"../TimerBlinking".stop()
 	$"../ComputerFanSound".stop()
 	var random = randi_range(10,30)
 	var death_time = random - GlobalVars.night_number 

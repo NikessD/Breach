@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://cdqmog8wulpnd"]
+[gd_scene format=3 uid="uid://cdqmog8wulpnd"]
 
 [ext_resource type="Script" uid="uid://b8rej42444r8e" path="res://scripts/loading_screen.gd" id="1_lb782"]
 
-[node name="Nacitaciobrazovka" type="Control"]
+[node name="Nacitaciobrazovka" type="Control" unique_id=1427906676]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +11,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_lb782")
 
-[node name="PanelContainer" type="PanelContainer" parent="."]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1908817233]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,15 +23,15 @@ offset_bottom = -617.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TextEdit" type="TextEdit" parent="PanelContainer"]
+[node name="TextEdit" type="TextEdit" parent="PanelContainer" unique_id=189780091]
 layout_mode = 2
 text = "NOC 1
 "
 editable = false
-virtual_keyboard_enabled = false
 wrap_mode = 1
+virtual_keyboard_enabled = false
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1850888083]
 wait_time = 1.985
 autostart = true
 

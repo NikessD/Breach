@@ -46,13 +46,15 @@ func kill():
 	
 
 func _on_shock_button_pressed() -> void:
-	if GlobalVars.camera_clicked == 3 and stage > 0:
+	if GlobalVars.camera_clicked == 3 and stage > 0 and stage < 4:
 		$"../UiPc/ShockButton/CageShock".play()
 		stage = 0
 		office.camera_static()
 		office.camera_change()
-		office.power -= 0.3*GlobalVars.night_number
+		office.power -= 0.25*GlobalVars.night_number
 		shocked()
+	
+		
 		
 func shocked():
 		move_timer.stop()

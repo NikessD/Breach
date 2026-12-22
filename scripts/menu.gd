@@ -14,7 +14,7 @@ func _ready() -> void:
 	if GlobalVars.night_number > 5:
 		$Menu/MenuButtons/CustomNight.set_visible(true)
 	else:
-		$Menu/MenuButtons/CustomNight.set_visible(true)
+		$Menu/MenuButtons/CustomNight.set_visible(false)
 	Saveload._load()
 	GlobalVars.night_number = Saveload.contents_to_save.night_number
 	GlobalVars.volume[1] = Saveload.contents_to_save.vfx_volume
@@ -189,3 +189,10 @@ func _on_playcustom_night_pressed() -> void:
 		$Static.self_modulate.a += 0.1
 		await get_tree().process_frame
 	await get_tree().create_timer(5).timeout
+
+
+func _on_delete_save_data_pressed() -> void:
+	Saveload.contents_to_save.night_number = 1
+	Saveload._save()
+	get_tree().change_scene_to_file("res://scenes/menu.tscn")
+	

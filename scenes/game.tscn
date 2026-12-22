@@ -6,8 +6,8 @@
 [ext_resource type="AudioStream" uid="uid://dsfejvc4etgcy" path="res://sounds/game/PowerDownSound.mp3" id="8_qouja"]
 [ext_resource type="Texture2D" uid="uid://didishfi1tj3j" path="res://textures/game/office_views/view_front/txt_view_front_dimmed.png" id="8_x2ts8"]
 [ext_resource type="Texture2D" uid="uid://d2icw08i8wh62" path="res://textures/game/office_views/view_front/txt_view_front_blackout.png" id="9_1fiuy"]
-[ext_resource type="AudioStream" uid="uid://1wlyih21qbd7" path="res://sounds/UI/office/torch-turned-on-flashlight-click-457506.mp3" id="9_ilysl"]
-[ext_resource type="AudioStream" uid="uid://c6wrh1kqs2vwa" path="res://sounds/UI/office/CamSelected.mp3" id="10_02fa5"]
+[ext_resource type="AudioStream" uid="uid://1wlyih21qbd7" path="res://sounds/ui/office/torch-turned-on-flashlight-click-457506.mp3" id="9_ilysl"]
+[ext_resource type="AudioStream" uid="uid://c6wrh1kqs2vwa" path="res://sounds/ui/office/CamSelected.mp3" id="10_02fa5"]
 [ext_resource type="Texture2D" uid="uid://cs1lbhuwberlw" path="res://textures/game/office_views/view_front/txt_view_front.png" id="12_331gb"]
 [ext_resource type="Texture2D" uid="uid://dvrb6wv254pdt" path="res://textures/game/office_views/left/view_motion/view_left_movement0002.png" id="12_vaoao"]
 [ext_resource type="Texture2D" uid="uid://bf7bt65puwwnx" path="res://textures/game/office_views/left/view_motion/view_left_movement0003.png" id="13_uaaia"]
@@ -193,14 +193,12 @@ data = PackedByteArray("SUQzAwAAAAAAEFRDT04AAAAGAAAAQmx1ZXP/84RkAAAAAAAAAAAAAAAA
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_k2jov"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_l0ny2"]
-load_path = "res://.godot/imported/PohledLevaAnim.png0015.png-80cfb70d2c75f347e7cdf5dc0e2333fa.ctex"
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_osiit"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wvj0x"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gm07v"]
-load_path = "res://.godot/imported/PohledpravaAnim.png0015.png-094dc9a15005c8a3328350fe9eb72605.ctex"
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ae4wi"]
 
@@ -923,7 +921,6 @@ animations = [{
 }]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hlvme"]
-load_path = "res://.godot/imported/cage_temp.png-ec043d23dbf32b92acf16fc0f85193f1.ctex"
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_e3n7k"]
 animations = [{
